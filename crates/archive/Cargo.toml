@@ -17,7 +17,7 @@ tempfile = "3"
 thiserror = "2"
 pulldown-cmark = { version = "=0.13.6", default-features = false }
 percent-encoding = "2"
-rusqlite = { version = "=0.43.0", features = ["bundled"] }
+rusqlite = { version = "=0.44.0", features = ["bundled"] }
 
 [lints]
 workspace = true

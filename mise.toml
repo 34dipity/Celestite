@@ -1,7 +1,7 @@
 [tools]
 rust = { version = "1.100.1", components = ["clippy", "rustfmt"] }
-node = "26.14.0"
-"aqua:pnpm/pnpm" = "12.26.0"
+node = "26.15.0"
+"aqua:pnpm/pnpm" = "12.29.0"
 just = "1.59.0"
 "cargo:cargo-deny" = "0.22.3"
 gitleaks = "8.30.1"
