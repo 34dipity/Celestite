@@ -4,4 +4,5 @@ target/
 src-tauri/gen/
 test-results/
 playwright-report/
+.svelte-check/
 .DS_Store
